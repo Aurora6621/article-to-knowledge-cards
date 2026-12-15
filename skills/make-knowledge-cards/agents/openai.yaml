@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make Knowledge Cards"
+  short_description: "把文章或本地 Markdown/TXT/PDF 提炼成 5-8 张知识卡片（PDF 先提取文本）"
+  default_prompt: "把下面的文章或本地 Markdown/TXT 文件整理成知识卡片；如果是 PDF 文件，先按「PDF 预处理」流程提取纯文本再提炼，只保留原文真正重要的知识。"

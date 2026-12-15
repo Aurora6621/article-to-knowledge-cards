@@ -1,0 +1,40 @@
+# Environment files
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Dependencies and build output
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local temp / test artifacts
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+*.tmp.txt
+*.tmp.pdf
+*.local.txt
+*.local.pdf
+/tmp/
+local-test/
+
+# Local tooling and internal planning documents
+.claude/
+.superpowers/
+docs/superpowers/
